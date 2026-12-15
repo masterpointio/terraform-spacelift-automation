@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.1](https://github.com/masterpointio/terraform-spacelift-automation/compare/v3.2.0...v3.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#159](https://github.com/masterpointio/terraform-spacelift-automation/issues/159)) ([414f268](https://github.com/masterpointio/terraform-spacelift-automation/commit/414f268ce80f68c4829e5039436c1300bcf8c528))
+
 ## [3.2.0](https://github.com/masterpointio/terraform-spacelift-automation/compare/v3.1.0...v3.2.0) (2026-09-21)
 
 
